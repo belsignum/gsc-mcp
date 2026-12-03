@@ -11,7 +11,7 @@ RUN npm run build && npm prune --omit=dev && mkdir /out && cp -r package.json no
 RUN mkdir -p /volumes/config /volumes/data/audit /volumes/keys
 
 # Laufzeit ohne Shell und Paketmanager
-FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:675c532423b908f9e56f9d60a4e62309b63cd2a3175acb90a46b96f7ee68e121
+FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:8beef58914f2d015cc01f24e8b004761363b7613163049cb7b751eb475cfe5a7
 ENV NODE_ENV=production \
     HOST=0.0.0.0 \
     PORT=3000 \
