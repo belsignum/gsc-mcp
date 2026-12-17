@@ -25,16 +25,16 @@
     "test": "node --test 'test/**/*.test.ts'"
   },
   "dependencies": {
-    "@googleapis/searchconsole": "^11.0.1",
+    "@googleapis/searchconsole": "^11.1.0",
     "@modelcontextprotocol/node": "^2.1.2",
-    "@modelcontextprotocol/server": "^2.4.0",
-    "google-auth-library": "^11.3.4",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "google-auth-library": "^11.4.0",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
-    "@types/node": "^24.19.4",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^24.19.5",
     "typescript": "^7.0.2"
   }
 }
